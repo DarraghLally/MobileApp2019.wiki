@@ -12,5 +12,6 @@ This tab is where I display the devices current GPS coords and DMS also the last
 
 ### Code Example:
 
-**Converting GPS to DMS:** This is just a snippet, converting GPS latitude to Degrees, minutes and seconds latitude
+**Converting GPS to DMS:** This is just a snippet, converting GPS latitude to Degrees, minutes and seconds latitude  
+
 ![convertCoords()](https://github.com/DarraghLally/MobileApp2019/blob/master/src/assets/imgs/convertLat.PNG) 
