@@ -4,3 +4,9 @@ The first tab the user encounters is very simple. A one button page that activat
 
 ![Hardware call](https://github.com/DarraghLally/MobileApp2019/blob/master/src/assets/imgs/lightCall.PNG)
 
+### Code Examples
+
+**Calling Hardware:** Making a call to check if torch is available, if so turn on  
+
+![toggleLight()](https://github.com/DarraghLally/MobileApp2019/blob/master/src/assets/imgs/torchCode%20.PNG)
+
