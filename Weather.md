@@ -8,3 +8,21 @@ This tab is where weather is displayed to the user. I am using [OpenWeatherMap](
 **3. Temperature:** Current temp in both Celsius and Fahrenheit - Data from API in form of Kelvin, I wrote two methods to convert to both C & F.  
 **4. Wind Speed:** Current wind speed in meters per second  
 **5. Wind Direction:** Current wind direction. Data from API in form of degrees, I wrote a method to convert to a compass bearing ie North, South, East, West
+
+### Code Examples
+
+**Calling the weather:** Calling the weather and the information that I wanted to add to the application
+
+![getMyWeather()](https://github.com/DarraghLally/MobileApp2019/blob/master/src/assets/imgs/getWeather.PNG)
+
+***
+
+**Converting Temps:** Call to API send back temperature in kelvin so I needed to add a function to convert to celsius and one for fahernheit while I'm at it
+
+![Convert temp Functions](https://github.com/DarraghLally/MobileApp2019/blob/master/src/assets/imgs/convertTemp.PNG)
+
+***
+
+**Converting wind direction:** Call to API sends back wind direction in degrees, I wrote a function to convert the degree into a compass bearing
+
+![getWindBearing()](https://github.com/DarraghLally/MobileApp2019/blob/master/src/assets/imgs/getWindBearing.PNG)
