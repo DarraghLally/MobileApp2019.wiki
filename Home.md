@@ -1,1 +1,1 @@
-Welcome to the MobileApp2019 wiki!
+**See pages 0 through 5 on the right hand side navigation bar**
